@@ -1,0 +1,29 @@
+{
+  "name": "projectfu-combat-modes",
+  "version": "0.1.0",
+  "description": "A FoundryVTT module that adds combat mode toggling for ProjectFU",
+  "type": "module",
+  "scripts": {
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write \"**/*.{js,json,md}\"",
+    "format:check": "prettier --check \"**/*.{js,json,md}\""
+  },
+  "keywords": [
+    "foundry-vtt",
+    "foundryvtt",
+    "fvtt",
+    "projectfu",
+    "combat",
+    "initiative"
+  ],
+  "author": "ProjectFU Combat Modes Contributors",
+  "license": "MIT",
+  "devDependencies": {
+    "eslint": "^9.0.0",
+    "prettier": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

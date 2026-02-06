@@ -1,0 +1,39 @@
+{
+  "id": "projectfu-combat-modes",
+  "title": "ProjectFU Combat Modes",
+  "description": "Adds the ability to toggle between ProjectFU's alternating turn structure and FoundryVTT's standard initiative-based combat system.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "12",
+    "verified": "13"
+  },
+  "authors": [
+    {
+      "name": "ProjectFU Combat Modes Contributors"
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "projectfu",
+        "type": "system",
+        "compatibility": {
+          "minimum": "1.0.0"
+        }
+      }
+    ],
+    "requires": [],
+    "recommends": []
+  },
+  "esmodules": ["scripts/module.js"],
+  "styles": [],
+  "languages": [],
+  "packs": [],
+  "url": "https://github.com/Sordlyk/projectfu-combat-modes",
+  "manifest": "https://github.com/Sordlyk/projectfu-combat-modes/releases/download/1.0.0/module.json",
+  "download": "https://github.com/Sordlyk/projectfu-combat-modes/archive/refs/tags/1.0.0.zip",
+  "license": "MIT",
+  "readme": "README.md",
+  "bugs": "",
+  "changelog": "https://github.com/Sordlyk/projectfu-combat-modes/blob/main/CHANGELOG.md"
+}
